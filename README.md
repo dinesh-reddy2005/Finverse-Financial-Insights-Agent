@@ -106,5 +106,4 @@ Grounded response / tool error / step-limit response
 
 The public Pharma-AI-Agent repository demonstrates a useful pattern of separating agent state, workflow, domain nodes, database access, and the application entry point. This project applies that general architecture to Finverse's existing fintech knowledge base and database.
 
-- Reference: https://github.com/bhaskarjyotisaha1/Pharma-AI-Agent
 - Finverse base: https://github.com/dinesh-reddy2005/FinVerse-RAG-Chatbot
